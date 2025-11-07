@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MercadoLocal - Apoya lo tuyo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1> MercadoLocal</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio" class="activo">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h2>Compra y vende productos locales</h2>
+        <p>Apoya a pequeños comerciantes de tu comunidad. Encuentra frutas frescas, ropa artesanal y mucho más.</p>
+        <button onclick="scrollToProductos()">Ver productos</button>
+    </section>
+
+    <main>
+        <section id="productos" class="productos">
+            <h2> Productos destacados</h2>
+            <div class="grid">
+                <div class="producto">
+                    <img src="frutas.jpg" alt="Frutas frescas">
+                    <h3>Frutas frescas</h3>
+                    <p>Canasta con frutas de temporada cultivadas localmente.</p>
+                    <span>$120 MXN</span>
+                    <button onclick="agregarCarrito('Frutas frescas')">Agregar al carrito</button>
+                </div>
+                <div class="producto">
+                    <img src="ropa.jpg" alt="Ropa">
+                    <h3>Ropa </h3>
+                    <p>Blusas bordadas a mano por artesanos locales.</p>
+                    <span>$250 MXN</span>
+                    <button onclick="agregarCarrito('Ropa artesanal')">Agregar al carrito</button>
+                </div>
+                <div class="producto">
+                    <img src="artesanias.jpeg" alt="Artesanías">
+                    <h3>Artesanías</h3>
+                    <p>Piezas únicas hechas con materiales reciclados.</p>
+                    <span>$180 MXN</span>
+                    <button onclick="agregarCarrito('Artesanías')">Agregar al carrito</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="carrito" class="carrito">
+            <h2> Tu carrito</h2>
+            <ul id="lista-carrito"></ul>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <h2> Contáctanos</h2>
+            <p>¿Quieres vender tus productos aquí? Escríbenos:</p>
+            <form onsubmit="enviarFormulario(event)">
+                <input type="text" id="nombre" placeholder="Tu nombre" required>
+                <input type="email" id="email" placeholder="Tu correo" required>
+                <textarea id="mensaje" placeholder="Describe tus productos" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 MercadoLocal | Hecho para impulsar tu negocio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
